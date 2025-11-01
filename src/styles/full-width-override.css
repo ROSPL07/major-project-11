@@ -1,0 +1,217 @@
+/* Full Width Overrides - Complete Solution */
+html, body {
+  max-width: 100% !important;
+  overflow-x: hidden !important;
+}
+
+.full-width-container {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  box-sizing: border-box !important;
+}
+
+/* Target page container directly */
+.page-container {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+}
+
+/* Override app container */
+.app {
+  max-width: 100% !important;
+  overflow-x: hidden !important;
+}
+
+/* Override container constraints */
+.container,
+.drug-interaction-container,
+.content-wrapper,
+.medication-search,
+.medications-list,
+.interaction-results,
+.additional-info,
+.interactions-list,
+.content,
+.dashboard,
+.dashboard-layout {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  padding-left: 2rem !important;
+  padding-right: 2rem !important;
+}
+
+/* Dashboard specific overrides */
+.dashboard {
+  padding: 2rem 5% !important;
+}
+
+/* Medicine reminder box styling */
+.notification-settings {
+  max-width: 1200px !important;
+  margin: 0 auto 2rem auto !important;
+  padding: 2rem !important;
+  border-radius: 16px !important;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.95), rgba(240, 245, 255, 0.95)) !important;
+  box-shadow: 0 10px 30px rgba(59, 130, 246, 0.2) !important;
+  border: 1px solid rgba(59, 130, 246, 0.15) !important;
+}
+
+/* Notification header styling */
+.notification-header {
+  display: flex !important;
+  align-items: center !important;
+  cursor: pointer !important;
+  margin-bottom: 1rem !important;
+}
+
+.notification-header h3 {
+  font-size: 1.25rem !important;
+  font-weight: 600 !important;
+  color: #1e40af !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.5rem !important;
+  width: 100% !important;
+}
+
+.toggle-icon {
+  margin-left: auto !important;
+  color: #3b82f6 !important;
+  font-size: 0.875rem !important;
+}
+
+/* Notification content styling */
+.notification-content {
+  transition: all 0.3s ease !important;
+  overflow: hidden !important;
+}
+
+/* Status badge styling */
+.status-badge {
+  display: inline-flex !important;
+  align-items: center !important;
+  padding: 0.5rem 1rem !important;
+  border-radius: 9999px !important;
+  font-size: 0.875rem !important;
+  font-weight: 500 !important;
+  margin-bottom: 1rem !important;
+}
+
+.status-allowed {
+  background-color: rgba(16, 185, 129, 0.1) !important;
+  color: #059669 !important;
+}
+
+.status-blocked {
+  background-color: rgba(239, 68, 68, 0.1) !important;
+  color: #dc2626 !important;
+}
+
+.status-pending {
+  background-color: rgba(245, 158, 11, 0.1) !important;
+  color: #d97706 !important;
+}
+
+/* Toggle switch styling */
+.toggle-switch {
+  position: relative !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  cursor: pointer !important;
+}
+
+.toggle-switch input {
+  opacity: 0 !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+.toggle-slider {
+  position: relative !important;
+  display: inline-block !important;
+  width: 50px !important;
+  height: 26px !important;
+  background-color: #e5e7eb !important;
+  border-radius: 34px !important;
+  transition: .4s !important;
+}
+
+.toggle-slider:before {
+  position: absolute !important;
+  content: "" !important;
+  height: 20px !important;
+  width: 20px !important;
+  left: 3px !important;
+  bottom: 3px !important;
+  background-color: white !important;
+  border-radius: 50% !important;
+  transition: .4s !important;
+}
+
+input:checked + .toggle-slider {
+  background-color: #3b82f6 !important;
+}
+
+input:checked + .toggle-slider:before {
+  transform: translateX(24px) !important;
+}
+
+.toggle-label {
+  margin-left: 10px !important;
+  font-weight: 500 !important;
+}
+
+/* Notification info styling */
+.notification-info {
+  background-color: rgba(59, 130, 246, 0.05) !important;
+  border-radius: 8px !important;
+  padding: 1rem !important;
+  margin-top: 1rem !important;
+}
+
+.notification-info h4 {
+  color: #1e40af !important;
+  margin-bottom: 0.5rem !important;
+  font-weight: 600 !important;
+}
+
+.notification-info p {
+  margin-bottom: 0.5rem !important;
+  color: #4b5563 !important;
+}
+
+.device-compatibility {
+  font-size: 0.875rem !important;
+  color: #6b7280 !important;
+}
+
+/* Fix for blurry download button */
+.download-button {
+  text-shadow: none !important;
+  font-weight: 600 !important;
+  filter: none !important;
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.2) !important;
+  background: linear-gradient(135deg, #059669 0%, #10b981 100%) !important;
+  border: none !important;
+  border-radius: 8px !important;
+  padding: 0.75rem 1.25rem !important;
+  letter-spacing: 0.5px !important;
+  color: white !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 0.5rem !important;
+  transition: all 0.3s ease !important;
+}
+
+.download-button:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 15px rgba(16, 185, 129, 0.3) !important;
+}
